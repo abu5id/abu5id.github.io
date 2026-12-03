@@ -1,0 +1,5 @@
+Contact: mailto:abu@abusid.com
+Contact: https://github.com/abus1dd/abus1dd.github.io/security/advisories/new
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: en, it
+Canonical: https://abusid.com/.well-known/security.txt
